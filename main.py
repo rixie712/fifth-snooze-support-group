@@ -1,4 +1,4 @@
-"""Fifth snooze entry, first draft after team review.
+"""Fifth snooze entry, revised after team review.
 
 The brief asked for a specific detail over a generic wake-up
 joke, so the clock now reports on the support group formed by
